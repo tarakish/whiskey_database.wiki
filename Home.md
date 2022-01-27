@@ -26,7 +26,7 @@
 7. **ローカルで作業ブランチを削除する**
     - git branch -d 作業ブランチ名
 
-**参照**
+**参考**
 - https://github.com/kohei-yamamoto1012/jojo-pose-exam/wiki
 - [GitHub Issueを用いた開発手順](https://zenn.dev/ogakuzuko/articles/2250f7c7331106)
 - [僕が考える最強のコミットメッセージの書き方 - Qiita](https://qiita.com/konatsu_p/items/dfe199ebe3a7d2010b3e?utm_source=Qiita%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&utm_campaign=1b94df5c7b-Qiita_newsletter_442_12_23_2020&utm_medium=email&utm_term=0_e44feaa081-1b94df5c7b-34690649)
