@@ -28,6 +28,7 @@
     - git branch -d 作業ブランチ名
 8. **herokuへpushする**
     - `git push heroku main`
+9. **2~8の手順を繰り返す**
 
 **参考**
 - https://github.com/kohei-yamamoto1012/jojo-pose-exam/wiki
