@@ -23,7 +23,7 @@
     - コメント欄に`close #issue番号`と書いて、merge時に対応するissueをクローズさせる
     - merge時には、リモートの作業ブランチは削除する
 6. **ローカルでpullする**
-    - `git ch main` → `git pull`
+    - `git checkout main` → `git pull`
 7. **ローカルで作業ブランチを削除する**
     - git branch -d 作業ブランチ名
 
