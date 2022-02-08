@@ -26,6 +26,8 @@
     - `git checkout main` → `git pull`
 7. **ローカルで作業ブランチを削除する**
     - git branch -d 作業ブランチ名
+8. **herokuへpushする**
+    - `git push heroku main`
 
 **参考**
 - https://github.com/kohei-yamamoto1012/jojo-pose-exam/wiki
